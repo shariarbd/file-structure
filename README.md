@@ -36,4 +36,11 @@ Perfect for developers who need to:
 
 ## 📂 Example Output
 
-Input path:
+Input path:  H:\xmp8\htdocs\file-structure
+
+Output Structure:
+
+file-structure/
+├── index.php
+├── LICENSE
+└── README.md
